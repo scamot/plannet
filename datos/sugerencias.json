@@ -1,20 +1,190 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-10",
  "sugerencias": [
-  {"id": "cal-quiquet", "titulo": "Cal Quiquet", "tipo": "restaurante", "lugar": "Barcelona", "zona": "Poblenou", "direccion": "C/ de Pujades, 93", "precio": "Menú de mediodía 18 €", "enlace": "https://www.theinfatuation.com/barcelona/reviews/cal-quiquet", "motivo": "Bodega catalana de barrio recién abierta en su Poblenou: coca de recapte y galta al vino de Montsant, sin postureo."},
-  {"id": "maiz-maiz", "titulo": "Maíz Maíz", "tipo": "restaurante", "lugar": "Barcelona", "zona": "Sant Antoni", "direccion": "C/ de Vilamarí, 9", "precio": "Sin reservas (salvo grupos de más de 5)", "enlace": "https://www.timeout.es/barcelona/es/restaurantes/maiz-maiz", "motivo": "Antojitos mexicanos con guiño catalán (flautas de cordero, guacamole con gamba): otro registro si le gustó la idea de Xuba Tacos."},
-  {"id": "arraval", "titulo": "Arraval", "tipo": "restaurante", "lugar": "Barcelona", "zona": "Raval", "direccion": "Hotel Casa Teva, C/ del Marquès de Barberà", "precio": "~26–50 € por persona", "enlace": "https://majestichotelgroup.com/en/barcelona/hotel-casa-teva/gastronomy/restaurant", "motivo": "De los cocineros de Al Kostat del Mar (que tiene apuntado en Begur): cocina catalana especiada para compartir, cerca de Suculent."},
-  {"id": "parada-torres", "titulo": "Parada Torres", "tipo": "restaurante", "lugar": "Barcelona", "zona": "Born / Gòtic", "direccion": "Mercat de Santa Caterina, Av. de Francesc Cambó, 16", "horario": "Dom–jue 12–24 h; vie y sáb hasta la 1 h", "precio": "~35 € por persona", "enlace": "https://paradatorres.com/reservas/", "motivo": "Barra de mercado de los hermanos Torres en el Born; encaja con un paseo por la Fira de Santa Llúcia."},
-  {"id": "fatherland-2026", "titulo": "Fatherland (Tierra de mi padre)", "tipo": "cine", "lugar": "Barcelona", "zona": "Varios cines", "fecha_inicio": "2026-12-04", "enlace": "https://www.ecartelera.com/peliculas/estrenos/", "motivo": "Lo nuevo de Pawlikowski (Cold War), premiado en Cannes: Thomas Mann y su hija Erika en la Alemania de posguerra; 82 minutos, ideal para una escapada al cine."},
-  {"id": "moscas-eimbcke", "titulo": "Moscas", "tipo": "cine", "lugar": "Barcelona", "zona": "Varios cines", "fecha_inicio": "2026-12-11", "enlace": "https://www.ecartelera.com/peliculas/moscas/", "motivo": "Drama en blanco y negro de Fernando Eimbcke premiado en la Berlinale, cine de autor íntimo en la línea de 'Nosotros'."},
-  {"id": "dune-parte-tres", "titulo": "Dune: Parte Tres", "tipo": "cine", "lugar": "Barcelona", "zona": "Varios cines", "fecha_inicio": "2026-12-18", "enlace": "https://www.ecartelera.com/peliculas/estrenos/", "motivo": "El gran estreno de las fiestas de Villeneuve, para pantalla grande si consiguen canguro."},
-  {"id": "a-cada-pas-pepa-plana", "titulo": "A cada pas (Pepa Plana)", "tipo": "teatro", "lugar": "Barcelona", "zona": "Poblenou", "direccion": "Sala Beckett, C/ de Pere IV, 228", "fecha_inicio": "2026-12-16", "fecha_fin": "2027-01-10", "enlace": "https://www.thenewbarcelonapost.com/mejores-espectaculos-teatro-navidad-barcelona-2026/", "motivo": "Clown sin palabras inspirado en 'Los días felices' en la Sala Beckett, cuya programación ya sigue; función corta y cerca de casa."},
-  {"id": "pastorets-pedrals-atrium", "titulo": "Pastorets (Josep Pedrals)", "tipo": "teatro", "lugar": "Barcelona", "zona": "Eixample", "direccion": "Sala Atrium, C/ del Consell de Cent, 435", "fecha_inicio": "2026-12-03", "fecha_fin": "2027-01-03", "enlace": "https://www.thenewbarcelonapost.com/mejores-espectaculos-teatro-navidad-barcelona-2026/", "motivo": "Versión gamberra de los Pastorets con Lucifer de protagonista: comedia navideña para adultos, como las que tiene apuntadas."},
-  {"id": "diego-el-cigala-apolo-2026", "titulo": "Diego El Cigala – Aurora", "tipo": "concierto", "lugar": "Barcelona", "zona": "Poble Sec", "direccion": "Teatre Apolo, Av. del Paral·lel, 59", "fecha_inicio": "2026-12-21", "horario": "20:00 h", "precio": "Desde 54 €", "enlace": "https://www.laganzua.net/conciertos/diego-el-cigala-barcelona-1016977", "motivo": "Flamenco y son con butaca en teatro, a pocos días de Navidad: plan de noche tranquilo y elegante."},
-  {"id": "amaia-palau-sant-jordi-2026", "titulo": "Amaia – Gira Arenas", "tipo": "concierto", "lugar": "Barcelona", "zona": "Montjuïc", "direccion": "Palau Sant Jordi, Pg. Olímpic, 5", "fecha_inicio": "2026-12-20", "horario": "20:00 h", "enlace": "https://www.laganzua.net/conciertos/amaia-barcelona-1013094", "motivo": "Primer gran Sant Jordi de Amaia presentando 'Si abro los ojos no es real', un domingo antes de las fiestas."},
-  {"id": "era-atomica-cccb", "titulo": "L'era atòmica", "tipo": "museo", "lugar": "Barcelona", "zona": "Raval", "direccion": "CCCB, C/ de Montalegre, 5", "fecha_inicio": "2026-11-26", "fecha_fin": "2027-05-17", "enlace": "https://www.barcelona-metropolitan.com/events/the-atomic-age/", "motivo": "Gran expo recién inaugurada con 250 obras (Dalí, Duchamp, Yoko Ono, Chillida); accesible con carrito y sin prisa de fechas."},
-  {"id": "llums-sant-pau-petit-princep", "titulo": "Els Llums de Sant Pau. El Petit Príncep", "tipo": "plan", "lugar": "Barcelona", "zona": "Guinardó", "direccion": "C/ de Sant Antoni Maria Claret, 167", "fecha_inicio": "2026-11-19", "fecha_fin": "2027-01-10", "horario": "Tardes desde 17:30/18:00 hasta 21 h (cerrado 24 y 31 dic y 5 ene)", "precio": "12,40–25,50 €; menores de 3 años gratis", "enlace": "https://elsllumsdesantpau.com/", "motivo": "Espectáculo de luces al aire libre en el recinto modernista que tiene pendiente; el bebé entra gratis."},
-  {"id": "fira-santa-llucia-2026", "titulo": "Fira de Santa Llúcia", "tipo": "plan", "lugar": "Barcelona", "zona": "Born / Gòtic", "direccion": "Pla de la Seu (Catedral)", "fecha_inicio": "2026-11-27", "fecha_fin": "2026-12-23", "precio": "Gratis", "enlace": "https://www.firadesantallucia.cat/", "motivo": "La feria navideña de siempre, con el Tió gegant: paseo con carrito para el primer Nadal del bebé (y el pesebre gratuito del claustro al lado)."},
-  {"id": "mac-mec-mic-sat", "titulo": "MAC MEC MIC (La Perla 29)", "tipo": "espectaculo", "lugar": "Barcelona", "zona": "Sant Andreu", "direccion": "SAT! Sant Andreu Teatre, C/ de Neopàtria, 54", "fecha_inicio": "2026-11-28", "fecha_fin": "2027-01-17", "horario": "Sáb y dom 10:30, 12:30 y 16:30", "precio": "16 €; menores de 10 meses gratis en brazos", "enlace": "https://ajuntament.barcelona.cat/memoriademocratica/en/detail/espectacle-familiar-mac-mec-mic-a-carrec-de-la-companyia-la-perla-29_99400761370", "motivo": "Teatro con títeres y música en directo pensado para la primera infancia, en horario de mañana: su primer teatro con el bebé."}
+  {
+   "id": "mineral",
+   "titulo": "Mineral",
+   "tipo": "restaurante",
+   "lugar": "Barcelona",
+   "zona": "Eixample",
+   "direccion": "Carrer de Mallorca, 166",
+   "precio": "Unos 60 € sin vino; carta y dos menús degustación",
+   "enlace": "https://www.mineralbcn.com/",
+   "motivo": "Lo más comentado del año en el Eixample (el Ara la llamó la mejor noticia gastronómica de 2026): cocina catalana moderna en barra de madera, para una cena especial a dos."
+  },
+  {
+   "id": "finca-nebot",
+   "titulo": "Finca Nebot",
+   "tipo": "restaurante",
+   "lugar": "Barcelona",
+   "zona": "Poblenou",
+   "direccion": "Carrer de Pujades, 133",
+   "precio": "Ticket medio 35–40 €",
+   "enlace": "https://www.timeout.es/barcelona/es/restaurantes/finca-nebot",
+   "motivo": "Casa de comidas catalana del grupo No Hay Mañana en el antiguo local de Bajarí (que tienes apuntado): huevos mimosa, coca de escalivada y canelón Rossini a buen precio."
+  },
+  {
+   "id": "bottega-bernacca",
+   "titulo": "Bottega Bernacca",
+   "tipo": "restaurante",
+   "lugar": "Barcelona",
+   "zona": "Gràcia",
+   "direccion": "Carrer de Bonavista (Gràcia)",
+   "enlace": "https://es.ara.cat/comer/aterriza-barrio-gracia-pasta-dente-triunfado-extranjero_1_5700813.html",
+   "motivo": "Te tira la cocina italiana: pasta fresca al dente (cacio e pepe, vongole) del chef barcelonés que triunfó en São Paulo, con buena bodega."
+  },
+  {
+   "id": "osteria-condal",
+   "titulo": "Osteria Condal",
+   "tipo": "restaurante",
+   "lugar": "Barcelona",
+   "zona": "Sant Antoni",
+   "direccion": "Avinguda del Paral·lel, 164",
+   "precio": "Carta; menús de 70 € y 90 €",
+   "enlace": "https://osteriacondal.es/",
+   "motivo": "El italiano de alta cocina de Paolo Casagrande (tres estrellas Michelin): el spaghettoni de bogavante es el plato que todo el mundo recomienda."
+  },
+  {
+   "id": "puedes-verlo-todo",
+   "titulo": "Puedes verlo todo",
+   "tipo": "cine",
+   "lugar": "Barcelona",
+   "zona": "Varios cines",
+   "fecha_inicio": "2026-12-25",
+   "enlace": "https://www.sensacine.com/noticias/cine/noticia-1000232548/",
+   "motivo": "El documental del año (Nathan Fielder y Lance Oppenheim) sobre los últimos días de Elizabeth Holmes antes de prisión; adelantaron el estreno por la demanda."
+  },
+  {
+   "id": "veo-caer-edificios-como-rayos",
+   "titulo": "Veo caer edificios como rayos",
+   "tipo": "cine",
+   "lugar": "Barcelona",
+   "zona": "Varios cines",
+   "fecha_inicio": "2027-01-08",
+   "enlace": "https://www.ecartelera.com/peliculas/estrenos",
+   "motivo": "Lo nuevo de Clio Barnard: cinco amigos de la infancia y la vida adulta, con uno de ellos a punto de ser padre; muy buena nota en la crítica."
+  },
+  {
+   "id": "hostal-de-les-tres-camelies",
+   "titulo": "L'hostal de les tres Camèlies",
+   "tipo": "teatro",
+   "lugar": "Barcelona",
+   "zona": "Poblenou",
+   "direccion": "TNC, Plaça de les Arts, 1",
+   "fecha_inicio": "2026-11-26",
+   "fecha_fin": "2027-01-03",
+   "enlace": "https://www.tnc.cat/en/lhostal-de-les-tres-camelies",
+   "motivo": "Rodoreda dirigida por Carme Portaceli en la Sala Gran del TNC: el gran montaje en catalán de estas fiestas, a un paso del Poblenou."
+  },
+  {
+   "id": "la-nit-de-nadal-palau",
+   "titulo": "La Nit de Nadal (Lamote de Grignon)",
+   "tipo": "concierto",
+   "lugar": "Barcelona",
+   "zona": "Born / Gòtic",
+   "direccion": "Palau de la Música Catalana, C. Palau de la Música, 4-6",
+   "sesiones": [
+    "2026-12-20"
+   ],
+   "horario": "18:30",
+   "precio": "25–58 €",
+   "enlace": "https://www.palaumusica.cat/en/la-nit-de-nadal-by-joan-lamote-de-grignon_1623736",
+   "motivo": "Plan navideño de tarde en el Palau con orquesta y coros (incluido uno infantil); unos 70 minutos sin pausa, ideal para volver pronto a casa."
+  },
+  {
+   "id": "los-enemigos-apolo",
+   "titulo": "Los Enemigos – Canciones Chulas",
+   "tipo": "concierto",
+   "lugar": "Barcelona",
+   "zona": "Poble Sec",
+   "direccion": "Sala Apolo, Nou de la Rambla, 113",
+   "sesiones": [
+    "2027-01-08"
+   ],
+   "horario": "21:00",
+   "enlace": "https://www.laganzua.net/conciertos/los-enemigos-barcelona-1015773",
+   "motivo": "Josele Santiago y compañía presentan disco nuevo en la Apolo, sala de tamaño perfecto para un viernes de rock sin aglomeraciones."
+  },
+  {
+   "id": "viva-suecia-sant-jordi",
+   "titulo": "Viva Suecia",
+   "tipo": "concierto",
+   "lugar": "Barcelona",
+   "zona": "Montjuïc",
+   "direccion": "Palau Sant Jordi, Passeig Olímpic, 5",
+   "sesiones": [
+    "2027-01-16"
+   ],
+   "horario": "21:00",
+   "precio": "Desde 34 €",
+   "enlace": "https://www.laganzua.net/conciertos/viva-suecia-barcelona-1015958",
+   "motivo": "El gran salto de los murcianos al Sant Jordi: indie coreable para una noche de sábado de canguro."
+  },
+  {
+   "id": "martin-kohlstedt-apolo",
+   "titulo": "Martin Kohlstedt",
+   "tipo": "concierto",
+   "lugar": "Barcelona",
+   "zona": "Poble Sec",
+   "direccion": "Sala Apolo, Nou de la Rambla, 113",
+   "sesiones": [
+    "2027-01-13"
+   ],
+   "horario": "20:30",
+   "precio": "Desde 33,50 €",
+   "enlace": "https://www.laganzua.net/conciertos/martin-kohlstedt-barcelona-1016594",
+   "motivo": "Piano neoclásico y electrónica improvisada entre semana: plan tranquilo y distinto para salir una noche sin trasnochar."
+  },
+  {
+   "id": "picasso-i-l-arquitectura",
+   "titulo": "Picasso i l'arquitectura",
+   "tipo": "museo",
+   "lugar": "Barcelona",
+   "zona": "Born / Gòtic",
+   "direccion": "Museu Picasso, Carrer de Montcada, 15-23",
+   "fecha_inicio": "2026-11-20",
+   "fecha_fin": "2027-03-07",
+   "enlace": "https://museupicassobcn.cat/en/whats-on/exhibition/picasso-and-architecture",
+   "motivo": "La gran expo del año de la Capital Mundial de la Arquitectura, en el Born que tanto frecuentas; encaja con tus visitas de arquitectura del MUHBA."
+  },
+  {
+   "id": "digital-impact-dhub",
+   "titulo": "Digital Impact (Biennal d'Arts Digitals)",
+   "tipo": "museo",
+   "lugar": "Barcelona",
+   "zona": "Poblenou",
+   "direccion": "Disseny Hub Barcelona, Plaça de les Glòries Catalanes, 37",
+   "fecha_inicio": "2026-10-22",
+   "fecha_fin": "2027-03-14",
+   "enlace": "https://ajuntament.barcelona.cat/museudeldisseny/en/exhibition/digital-impact",
+   "motivo": "Expo inmersiva de arte digital en el DHUB, junto a Glòries: espacio amplio y accesible para ir con el cochecito una mañana."
+  },
+  {
+   "id": "natalis-poble-espanyol",
+   "titulo": "Natalis: Navidad en el Poble Espanyol",
+   "tipo": "plan",
+   "lugar": "Barcelona",
+   "zona": "Montjuïc",
+   "direccion": "Poble Espanyol, Av. Francesc Ferrer i Guàrdia, 13",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2027-01-04",
+   "precio": "13 €",
+   "enlace": "https://poble-espanyol.com/en/activity/christmas-at-poble",
+   "motivo": "Paseo navideño por calles peatonales con Papá Noel (hasta el 24) y los Reyes (del 26 al 4 de enero): plan de familia para la primera Navidad con el bebé."
+  },
+  {
+   "id": "fira-de-nadal-sagrada-familia",
+   "titulo": "Fira de Nadal de la Sagrada Família",
+   "tipo": "plan",
+   "lugar": "Barcelona",
+   "zona": "Eixample",
+   "direccion": "Plaça de la Sagrada Família",
+   "fecha_inicio": "2026-11-21",
+   "fecha_fin": "2026-12-23",
+   "horario": "Cada día de 10:00 a 21:00",
+   "precio": "Gratis",
+   "enlace": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-nadal-a-la-sagrada-familia-99400017122",
+   "motivo": "Alternativa más tranquila que Santa Llúcia y en el Eixample: paseo con cochecito entre puestos de figuras del belén, abetos y artesanía."
+  }
  ]
 }
