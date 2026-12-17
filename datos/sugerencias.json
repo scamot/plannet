@@ -1,190 +1,198 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-17",
  "sugerencias": [
   {
-   "id": "mineral",
-   "titulo": "Mineral",
+   "id": "barra-de-l-avenir",
+   "titulo": "La Barra de l'Avenir",
    "tipo": "restaurante",
    "lugar": "Barcelona",
    "zona": "Eixample",
-   "direccion": "Carrer de Mallorca, 166",
-   "precio": "Unos 60 € sin vino; carta y dos menús degustación",
-   "enlace": "https://www.mineralbcn.com/",
-   "motivo": "Lo más comentado del año en el Eixample (el Ara la llamó la mejor noticia gastronómica de 2026): cocina catalana moderna en barra de madera, para una cena especial a dos."
+   "direccion": "Passeig de Sant Joan, 60",
+   "precio": "Menú de mediodía sobre 20 €; carta 30–35 €",
+   "enlace": "https://es.ara.cat/comer/cocina-catalana-contemporanea-barcelona-porron-bajarlo_1_5878422.html",
+   "motivo": "Cocina catalana de barra, platos bien hechos (capipota con sepia, tartar de calamar) y porrón a compartir, del equipo del restaurante Avenir: muy en la línea de las barras que tienes apuntadas en el Eixample."
   },
   {
-   "id": "finca-nebot",
-   "titulo": "Finca Nebot",
+   "id": "tru-artur-martinez",
+   "titulo": "Trü",
    "tipo": "restaurante",
    "lugar": "Barcelona",
-   "zona": "Poblenou",
-   "direccion": "Carrer de Pujades, 133",
-   "precio": "Ticket medio 35–40 €",
-   "enlace": "https://www.timeout.es/barcelona/es/restaurantes/finca-nebot",
-   "motivo": "Casa de comidas catalana del grupo No Hay Mañana en el antiguo local de Bajarí (que tienes apuntado): huevos mimosa, coca de escalivada y canelón Rossini a buen precio."
+   "zona": "Eixample",
+   "direccion": "Carrer de Còrsega, 232",
+   "horario": "Solo cenas; domingos cerrado",
+   "precio": "Unos 60 € por persona",
+   "enlace": "https://es.ara.cat/comer/tru-nueva-taberna-cocina-catalana-chef-artur-martinez_1_5658511.html",
+   "motivo": "La taberna informal de Artur Martínez (Aürt, una estrella Michelin): cocina catalana de confort en barra para una cena a dos con canguro."
   },
   {
-   "id": "bottega-bernacca",
-   "titulo": "Bottega Bernacca",
+   "id": "piedra-amigo",
+   "titulo": "Piedra",
    "tipo": "restaurante",
    "lugar": "Barcelona",
-   "zona": "Gràcia",
-   "direccion": "Carrer de Bonavista (Gràcia)",
-   "enlace": "https://es.ara.cat/comer/aterriza-barrio-gracia-pasta-dente-triunfado-extranjero_1_5700813.html",
-   "motivo": "Te tira la cocina italiana: pasta fresca al dente (cacio e pepe, vongole) del chef barcelonés que triunfó en São Paulo, con buena bodega."
+   "zona": "Sarrià",
+   "direccion": "Carrer d'Amigó, 33",
+   "enlace": "https://www.theinfatuation.com/barcelona/reviews/piedra-barcelona",
+   "motivo": "Bar de vinos con más de 400 botellas y platillos de inspiración argentina (mollejas, milanesas), en la misma calle que el Flying Monkey, que tienes pendiente."
   },
   {
-   "id": "osteria-condal",
-   "titulo": "Osteria Condal",
+   "id": "bornes",
+   "titulo": "Bornès",
    "tipo": "restaurante",
    "lugar": "Barcelona",
-   "zona": "Sant Antoni",
-   "direccion": "Avinguda del Paral·lel, 164",
-   "precio": "Carta; menús de 70 € y 90 €",
-   "enlace": "https://osteriacondal.es/",
-   "motivo": "El italiano de alta cocina de Paolo Casagrande (tres estrellas Michelin): el spaghettoni de bogavante es el plato que todo el mundo recomienda."
+   "zona": "Born / Gòtic",
+   "direccion": "Carrer de la Carassa, 2",
+   "horario": "Desde las 18:00",
+   "enlace": "https://www.theinfatuation.com/barcelona/guides/best-new-barcelona-restaurants-hit-list",
+   "motivo": "Tapas catalanas con un giro (buñuelos de bacalao, brioche de fricandó) y más de cien vinos catalanes en tu zona de tapeo del Born; abre a las 18:00, buena hora para cenar pronto."
   },
   {
-   "id": "puedes-verlo-todo",
-   "titulo": "Puedes verlo todo",
-   "tipo": "cine",
-   "lugar": "Barcelona",
-   "zona": "Varios cines",
-   "fecha_inicio": "2026-12-25",
-   "enlace": "https://www.sensacine.com/noticias/cine/noticia-1000232548/",
-   "motivo": "El documental del año (Nathan Fielder y Lance Oppenheim) sobre los últimos días de Elizabeth Holmes antes de prisión; adelantaron el estreno por la demanda."
-  },
-  {
-   "id": "veo-caer-edificios-como-rayos",
-   "titulo": "Veo caer edificios como rayos",
+   "id": "minotauro-zvyagintsev",
+   "titulo": "Minotauro",
    "tipo": "cine",
    "lugar": "Barcelona",
    "zona": "Varios cines",
    "fecha_inicio": "2027-01-08",
-   "enlace": "https://www.ecartelera.com/peliculas/estrenos",
-   "motivo": "Lo nuevo de Clio Barnard: cinco amigos de la infancia y la vida adulta, con uno de ellos a punto de ser padre; muy buena nota en la crítica."
+   "horario": "141 min",
+   "enlace": "https://www.filmaffinity.com/es/film979095.html",
+   "motivo": "Lo nuevo de Zviáguintsev (Leviatán), Gran Premio del Jurado en Cannes: thriller de un empresario en la Rusia de 2022, para una noche de cine de autor."
   },
   {
-   "id": "hostal-de-les-tres-camelies",
-   "titulo": "L'hostal de les tres Camèlies",
+   "id": "fjord-mungiu",
+   "titulo": "Fjord",
+   "tipo": "cine",
+   "lugar": "Barcelona",
+   "zona": "Varios cines",
+   "fecha_inicio": "2027-01-15",
+   "horario": "146 min",
+   "enlace": "https://decine21.com/peliculas/fjord-51425",
+   "motivo": "La Palma de Oro de 2026, de Cristian Mungiu: una familia recién llegada a un pueblo noruego, bajo sospecha por cómo educa a sus hijos. Ojo, es un tema duro para padres recientes."
+  },
+  {
+   "id": "retrat-dorian-gray-romea",
+   "titulo": "El retrat de Dorian Gray",
    "tipo": "teatro",
    "lugar": "Barcelona",
-   "zona": "Poblenou",
-   "direccion": "TNC, Plaça de les Arts, 1",
-   "fecha_inicio": "2026-11-26",
-   "fecha_fin": "2027-01-03",
-   "enlace": "https://www.tnc.cat/en/lhostal-de-les-tres-camelies",
-   "motivo": "Rodoreda dirigida por Carme Portaceli en la Sala Gran del TNC: el gran montaje en catalán de estas fiestas, a un paso del Poblenou."
+   "zona": "Raval",
+   "direccion": "Teatre Romea, Carrer de l'Hospital, 51",
+   "fecha_inicio": "2026-12-17",
+   "fecha_fin": "2027-01-17",
+   "horario": "90 min, en catalán",
+   "precio": "Desde 25 €",
+   "enlace": "https://www.atrapalo.com/entradas/el-retrat-de-dorian-gray-grec-2026_e4945258/",
+   "motivo": "Àngels Gonyalons sola en escena con cuarteto de cuerda en directo: uno de los éxitos del Grec 2026, que tenías en la lista, de vuelta en el Romea."
   },
   {
-   "id": "la-nit-de-nadal-palau",
-   "titulo": "La Nit de Nadal (Lamote de Grignon)",
+   "id": "estiueig-espai-texas",
+   "titulo": "L'estiueig",
+   "tipo": "teatro",
+   "lugar": "Barcelona",
+   "zona": "Gràcia",
+   "direccion": "Espai Texas, Carrer de Bailèn, 205",
+   "fecha_inicio": "2026-12-16",
+   "fecha_fin": "2027-01-14",
+   "horario": "90 min, en catalán",
+   "precio": "25 € (18,75 € con descuento en Atrápalo)",
+   "enlace": "https://www.atrapalo.com/entradas/l-estiueig_e4951649/",
+   "motivo": "Comedia a partir de Goldoni sobre aristócratas que preparan las vacaciones: teatro ligero en catalán, como las comedias que sueles apuntar."
+  },
+  {
+   "id": "mujeres-apolo-2027",
+   "titulo": "Mujeres",
+   "tipo": "concierto",
+   "lugar": "Barcelona",
+   "zona": "Poble Sec",
+   "direccion": "Sala Apolo, Nou de la Rambla, 113",
+   "sesiones": [
+    "2027-01-22"
+   ],
+   "horario": "19:00",
+   "precio": "Desde 20 €",
+   "enlace": "https://www.laganzua.net/conciertos/mujeres-barcelona-1017404",
+   "motivo": "El trío barcelonés de power pop presenta «Es un dolor inexplicable» en casa, y a las 19:00: concierto de viernes sin trasnochar."
+  },
+  {
+   "id": "pop-rock-simfonic-palau",
+   "titulo": "Pop-rock simfònic",
    "tipo": "concierto",
    "lugar": "Barcelona",
    "zona": "Born / Gòtic",
    "direccion": "Palau de la Música Catalana, C. Palau de la Música, 4-6",
    "sesiones": [
-    "2026-12-20"
+    "2027-01-23"
    ],
    "horario": "18:30",
-   "precio": "25–58 €",
-   "enlace": "https://www.palaumusica.cat/en/la-nit-de-nadal-by-joan-lamote-de-grignon_1623736",
-   "motivo": "Plan navideño de tarde en el Palau con orquesta y coros (incluido uno infantil); unos 70 minutos sin pausa, ideal para volver pronto a casa."
+   "precio": "25–76 €",
+   "enlace": "https://www.palaumusica.cat/en/symphonic-pop-rock_1630697",
+   "motivo": "Queen, Pink Floyd, Beatles o ABBA con la Simfònica del Vallès y coro en el Palau: 80 minutos sin pausa un sábado por la tarde."
   },
   {
-   "id": "los-enemigos-apolo",
-   "titulo": "Los Enemigos – Canciones Chulas",
-   "tipo": "concierto",
-   "lugar": "Barcelona",
-   "zona": "Poble Sec",
-   "direccion": "Sala Apolo, Nou de la Rambla, 113",
-   "sesiones": [
-    "2027-01-08"
-   ],
-   "horario": "21:00",
-   "enlace": "https://www.laganzua.net/conciertos/los-enemigos-barcelona-1015773",
-   "motivo": "Josele Santiago y compañía presentan disco nuevo en la Apolo, sala de tamaño perfecto para un viernes de rock sin aglomeraciones."
-  },
-  {
-   "id": "viva-suecia-sant-jordi",
-   "titulo": "Viva Suecia",
-   "tipo": "concierto",
-   "lugar": "Barcelona",
-   "zona": "Montjuïc",
-   "direccion": "Palau Sant Jordi, Passeig Olímpic, 5",
-   "sesiones": [
-    "2027-01-16"
-   ],
-   "horario": "21:00",
-   "precio": "Desde 34 €",
-   "enlace": "https://www.laganzua.net/conciertos/viva-suecia-barcelona-1015958",
-   "motivo": "El gran salto de los murcianos al Sant Jordi: indie coreable para una noche de sábado de canguro."
-  },
-  {
-   "id": "martin-kohlstedt-apolo",
-   "titulo": "Martin Kohlstedt",
-   "tipo": "concierto",
-   "lugar": "Barcelona",
-   "zona": "Poble Sec",
-   "direccion": "Sala Apolo, Nou de la Rambla, 113",
-   "sesiones": [
-    "2027-01-13"
-   ],
-   "horario": "20:30",
-   "precio": "Desde 33,50 €",
-   "enlace": "https://www.laganzua.net/conciertos/martin-kohlstedt-barcelona-1016594",
-   "motivo": "Piano neoclásico y electrónica improvisada entre semana: plan tranquilo y distinto para salir una noche sin trasnochar."
-  },
-  {
-   "id": "picasso-i-l-arquitectura",
-   "titulo": "Picasso i l'arquitectura",
+   "id": "charlotte-perriand-miro",
+   "titulo": "Charlotte Perriand",
    "tipo": "museo",
    "lugar": "Barcelona",
-   "zona": "Born / Gòtic",
-   "direccion": "Museu Picasso, Carrer de Montcada, 15-23",
-   "fecha_inicio": "2026-11-20",
-   "fecha_fin": "2027-03-07",
-   "enlace": "https://museupicassobcn.cat/en/whats-on/exhibition/picasso-and-architecture",
-   "motivo": "La gran expo del año de la Capital Mundial de la Arquitectura, en el Born que tanto frecuentas; encaja con tus visitas de arquitectura del MUHBA."
+   "zona": "Montjuïc",
+   "direccion": "Fundació Joan Miró, Av. de Miramar, 1",
+   "fecha_inicio": "2026-10-06",
+   "fecha_fin": "2027-03-28",
+   "horario": "Martes a domingo, 10:00–19:00",
+   "precio": "18 €; menores de 12 años gratis",
+   "enlace": "https://www.barcelona.cat/museusbarcelona/ca/exposicio/exposicio-charlotte-perriand-99400772024",
+   "motivo": "Antológica de la diseñadora y arquitecta, con su diálogo con Sert, en el edificio del propio Sert: excusa perfecta para ir por fin a la Fundació Miró, que tienes pendiente."
   },
   {
-   "id": "digital-impact-dhub",
-   "titulo": "Digital Impact (Biennal d'Arts Digitals)",
+   "id": "jujol-400-metros-mnac",
+   "titulo": "Jujol 400 metros",
    "tipo": "museo",
    "lugar": "Barcelona",
-   "zona": "Poblenou",
-   "direccion": "Disseny Hub Barcelona, Plaça de les Glòries Catalanes, 37",
-   "fecha_inicio": "2026-10-22",
-   "fecha_fin": "2027-03-14",
-   "enlace": "https://ajuntament.barcelona.cat/museudeldisseny/en/exhibition/digital-impact",
-   "motivo": "Expo inmersiva de arte digital en el DHUB, junto a Glòries: espacio amplio y accesible para ir con el cochecito una mañana."
-  },
-  {
-   "id": "natalis-poble-espanyol",
-   "titulo": "Natalis: Navidad en el Poble Espanyol",
-   "tipo": "plan",
-   "lugar": "Barcelona",
    "zona": "Montjuïc",
-   "direccion": "Poble Espanyol, Av. Francesc Ferrer i Guàrdia, 13",
-   "fecha_inicio": "2026-11-28",
-   "fecha_fin": "2027-01-04",
-   "precio": "13 €",
-   "enlace": "https://poble-espanyol.com/en/activity/christmas-at-poble",
-   "motivo": "Paseo navideño por calles peatonales con Papá Noel (hasta el 24) y los Reyes (del 26 al 4 de enero): plan de familia para la primera Navidad con el bebé."
+   "direccion": "Museu Nacional d'Art de Catalunya, Palau Nacional",
+   "fecha_inicio": "2026-12-16",
+   "fecha_fin": "2027-04-11",
+   "enlace": "https://www.museunacional.cat/es/jujol-400-metros",
+   "motivo": "Recién abierta: 400 metros de muebles, dibujos y documentos de Jujol, colaborador de Gaudí, ordenados por Perejaume; encaja con el modernismo que tienes pendiente (Sant Pau, La Pedrera)."
   },
   {
-   "id": "fira-de-nadal-sagrada-familia",
-   "titulo": "Fira de Nadal de la Sagrada Família",
+   "id": "fira-de-reis-gran-via-2026",
+   "titulo": "Fira de Reis de la Gran Via",
    "tipo": "plan",
    "lugar": "Barcelona",
    "zona": "Eixample",
-   "direccion": "Plaça de la Sagrada Família",
-   "fecha_inicio": "2026-11-21",
-   "fecha_fin": "2026-12-23",
-   "horario": "Cada día de 10:00 a 21:00",
+   "direccion": "Gran Via, entre Muntaner y Calàbria",
+   "fecha_inicio": "2026-12-16",
+   "fecha_fin": "2027-01-05",
+   "horario": "10:00–21:00 (sábados y vísperas de festivo hasta las 22:00; 5 de enero hasta las 3:00)",
    "precio": "Gratis",
-   "enlace": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-nadal-a-la-sagrada-familia-99400017122",
-   "motivo": "Alternativa más tranquila que Santa Llúcia y en el Eixample: paseo con cochecito entre puestos de figuras del belén, abetos y artesanía."
+   "enlace": "https://beteve.cat/agenda/fira-reis-gran-via-barcelona/",
+   "motivo": "Paseo con cochecito entre puestos de juguetes y artesanía para los primeros Reyes del bebé; mejor entre semana por la mañana."
+  },
+  {
+   "id": "festival-infancia-2026",
+   "titulo": "Festival de la Infància",
+   "tipo": "plan",
+   "lugar": "Barcelona",
+   "zona": "Montjuïc",
+   "direccion": "Fira Montjuïc, Palaus 1 y 2",
+   "fecha_inicio": "2026-12-27",
+   "fecha_fin": "2026-12-31",
+   "horario": "10:00–15:00 y 16:00–21:00 (el 31, solo mañana)",
+   "precio": "11 €; pack familiar de 4, 38 €",
+   "enlace": "https://festivalinfancia.com/",
+   "motivo": "A cubierto en Fira Montjuïc y con Espai Mini para 0-4 años; este año, talleres dedicados a Gaudí. Los menores de 1 año no necesitan entrada."
+  },
+  {
+   "id": "cavalcada-reis-2027",
+   "titulo": "Cavalcada de Reis",
+   "tipo": "plan",
+   "lugar": "Barcelona",
+   "zona": "Varios barrios",
+   "direccion": "De Marquès de l'Argentera a Montjuïc, por Paral·lel, Sant Antoni y Sepúlveda",
+   "sesiones": [
+    "2027-01-05"
+   ],
+   "horario": "Llegada por mar 16:30; cabalgata 18:00–21:10 aprox.",
+   "precio": "Gratis",
+   "enlace": "https://beteve.cat/agenda/cavalcada-reis-barcelona-recorregut/",
+   "motivo": "La primera cabalgata del bebé: la llegada en barco al Portal de la Pau (16:30) es la opción más temprana, y por Sant Antoni pasa hacia las 19:45."
   }
  ]
 }
