@@ -1,49 +1,49 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-24",
  "sugerencias": [
   {
-   "id": "barra-de-l-avenir",
-   "titulo": "La Barra de l'Avenir",
+   "id": "bar-gros-eixample",
+   "titulo": "Bar Gros",
    "tipo": "restaurante",
    "lugar": "Barcelona",
    "zona": "Eixample",
-   "direccion": "Passeig de Sant Joan, 60",
-   "precio": "Menú de mediodía sobre 20 €; carta 30–35 €",
-   "enlace": "https://es.ara.cat/comer/cocina-catalana-contemporanea-barcelona-porron-bajarlo_1_5878422.html",
-   "motivo": "Cocina catalana de barra, platos bien hechos (capipota con sepia, tartar de calamar) y porrón a compartir, del equipo del restaurante Avenir: muy en la línea de las barras que tienes apuntadas en el Eixample."
+   "direccion": "Carrer de Provença, 202",
+   "horario": "Todos los días, 12:30–23:30",
+   "precio": "35–40 € por persona",
+   "enlace": "https://www.directoalpaladar.com/viajes/este-bar-barcelona-reivindica-raciones-enormes-que-nadie-se-vaya-hambre-siempre-hemos-trabajado-asi-gente-flipa",
+   "motivo": "Bar de raciones enormes (croquetas, bombas de rabo de toro, huevos rotos) del equipo de Casa Angelita, abierto todos los días y sin reservas complicadas: plan fácil a pocos pasos de tus barras del Eixample."
   },
   {
-   "id": "tru-artur-martinez",
-   "titulo": "Trü",
+   "id": "osteria-condal",
+   "titulo": "Osteria Condal",
    "tipo": "restaurante",
    "lugar": "Barcelona",
    "zona": "Eixample",
-   "direccion": "Carrer de Còrsega, 232",
-   "horario": "Solo cenas; domingos cerrado",
-   "precio": "Unos 60 € por persona",
-   "enlace": "https://es.ara.cat/comer/tru-nueva-taberna-cocina-catalana-chef-artur-martinez_1_5658511.html",
-   "motivo": "La taberna informal de Artur Martínez (Aürt, una estrella Michelin): cocina catalana de confort en barra para una cena a dos con canguro."
+   "direccion": "Avinguda del Paral·lel, 164",
+   "precio": "Carta; menús degustación de 70 € y 90 €",
+   "enlace": "https://www.theinfatuation.com/barcelona/reviews/osteria-condal",
+   "motivo": "La osteria de Paolo Casagrande (tres estrellas en Lasarte) con espaguetones de bogavante: una cena italiana especial, en la línea de Sartoria Panatieri, que ya marcaste como hecho."
   },
   {
-   "id": "piedra-amigo",
-   "titulo": "Piedra",
+   "id": "finca-nebot-poblenou",
+   "titulo": "Finca Nebot",
    "tipo": "restaurante",
    "lugar": "Barcelona",
-   "zona": "Sarrià",
-   "direccion": "Carrer d'Amigó, 33",
-   "enlace": "https://www.theinfatuation.com/barcelona/reviews/piedra-barcelona",
-   "motivo": "Bar de vinos con más de 400 botellas y platillos de inspiración argentina (mollejas, milanesas), en la misma calle que el Flying Monkey, que tienes pendiente."
+   "zona": "Poblenou",
+   "direccion": "Carrer de Pujades, 133",
+   "enlace": "https://es.ara.cat/comer/finca-nebot-huevos-mimosa-oreja-frita-fideos-cazuela-corazon-barrio-poblenou_1_5799114.html",
+   "motivo": "Cocina catalana de barrio (fideos a la cazuela, oreja frita, flan) de Leo Chechelnitzky, el de Mal Parit, que tienes pendiente: otra opción para tu ruta por Poblenou."
   },
   {
-   "id": "bornes",
-   "titulo": "Bornès",
+   "id": "cal-quiquet-poblenou",
+   "titulo": "Cal Quiquet",
    "tipo": "restaurante",
    "lugar": "Barcelona",
-   "zona": "Born / Gòtic",
-   "direccion": "Carrer de la Carassa, 2",
-   "horario": "Desde las 18:00",
-   "enlace": "https://www.theinfatuation.com/barcelona/guides/best-new-barcelona-restaurants-hit-list",
-   "motivo": "Tapas catalanas con un giro (buñuelos de bacalao, brioche de fricandó) y más de cien vinos catalanes en tu zona de tapeo del Born; abre a las 18:00, buena hora para cenar pronto."
+   "zona": "Poblenou",
+   "direccion": "Carrer de Pujades, 93",
+   "precio": "Menú de mediodía 18 €",
+   "enlace": "https://www.theinfatuation.com/barcelona/reviews/cal-quiquet",
+   "motivo": "Casa de comidas catalana recién abierta con menú de mediodía a 18 €: un almuerzo sencillo entre semana, cerca de Catacroquet y Bajari."
   },
   {
    "id": "minotauro-zvyagintsev",
@@ -57,15 +57,27 @@
    "motivo": "Lo nuevo de Zviáguintsev (Leviatán), Gran Premio del Jurado en Cannes: thriller de un empresario en la Rusia de 2022, para una noche de cine de autor."
   },
   {
-   "id": "fjord-mungiu",
-   "titulo": "Fjord",
+   "id": "elsinor-simon-stone",
+   "titulo": "Elsinor",
    "tipo": "cine",
    "lugar": "Barcelona",
    "zona": "Varios cines",
-   "fecha_inicio": "2027-01-15",
-   "horario": "146 min",
-   "enlace": "https://decine21.com/peliculas/fjord-51425",
-   "motivo": "La Palma de Oro de 2026, de Cristian Mungiu: una familia recién llegada a un pueblo noruego, bajo sospecha por cómo educa a sus hijos. Ojo, es un tema duro para padres recientes."
+   "fecha_inicio": "2027-01-20",
+   "enlace": "https://www.lahiguera.net/cinemania/pelicula/12600",
+   "motivo": "Andrew Scott como Ian Charleson, el actor de «Carros de fuego», preparando un Hamlet en 1989; dirige Simon Stone. Cine sobre teatro, para alguien con tanto teatro apuntado."
+  },
+  {
+   "id": "forat-blanc-beckett",
+   "titulo": "El forat blanc",
+   "tipo": "teatro",
+   "lugar": "Barcelona",
+   "zona": "Poblenou",
+   "direccion": "Sala Beckett, Carrer de Pere IV, 228",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": "2027-01-17",
+   "horario": "En catalán",
+   "enlace": "https://es.ara.cat/cultura/teatro/sergi-belbel-vuelve-musical-madre-quiere-convertir-hijos-luz_1_5925790.html",
+   "motivo": "El primer musical de la Beckett, de Sergi Belbel y Òscar Roig: una madre reúne a sus cuatro hijos antes de morir. Concreta tu «Programación Sala Beckett» pendiente antes del 17 de enero."
   },
   {
    "id": "retrat-dorian-gray-romea",
@@ -82,62 +94,47 @@
    "motivo": "Àngels Gonyalons sola en escena con cuarteto de cuerda en directo: uno de los éxitos del Grec 2026, que tenías en la lista, de vuelta en el Romea."
   },
   {
-   "id": "estiueig-espai-texas",
-   "titulo": "L'estiueig",
-   "tipo": "teatro",
+   "id": "viva-suecia-palau-2027",
+   "titulo": "Viva Suecia",
+   "tipo": "concierto",
    "lugar": "Barcelona",
-   "zona": "Gràcia",
-   "direccion": "Espai Texas, Carrer de Bailèn, 205",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2027-01-14",
-   "horario": "90 min, en catalán",
-   "precio": "25 € (18,75 € con descuento en Atrápalo)",
-   "enlace": "https://www.atrapalo.com/entradas/l-estiueig_e4951649/",
-   "motivo": "Comedia a partir de Goldoni sobre aristócratas que preparan las vacaciones: teatro ligero en catalán, como las comedias que sueles apuntar."
+   "zona": "Montjuïc",
+   "direccion": "Palau Sant Jordi, Passeig Olímpic, 5-7",
+   "sesiones": [
+    "2027-01-16"
+   ],
+   "horario": "21:00",
+   "precio": "Desde 34 €",
+   "enlace": "https://www.laganzua.net/conciertos/viva-suecia-barcelona-1015958",
+   "motivo": "Los murcianos dan el salto al Palau Sant Jordi un sábado: un gran concierto de indie para una noche con canguro."
   },
   {
-   "id": "mujeres-apolo-2027",
-   "titulo": "Mujeres",
+   "id": "martin-kohlstedt-apolo",
+   "titulo": "Martin Kohlstedt",
    "tipo": "concierto",
    "lugar": "Barcelona",
    "zona": "Poble Sec",
    "direccion": "Sala Apolo, Nou de la Rambla, 113",
    "sesiones": [
-    "2027-01-22"
+    "2027-01-13"
    ],
-   "horario": "19:00",
-   "precio": "Desde 20 €",
-   "enlace": "https://www.laganzua.net/conciertos/mujeres-barcelona-1017404",
-   "motivo": "El trío barcelonés de power pop presenta «Es un dolor inexplicable» en casa, y a las 19:00: concierto de viernes sin trasnochar."
+   "horario": "20:30",
+   "precio": "Desde 33,50 €",
+   "enlace": "https://www.laganzua.net/conciertos/martin-kohlstedt-barcelona-1016594",
+   "motivo": "Piano y electrónica de este compositor alemán, que improvisa en directo: un concierto tranquilo y de entre semana que termina pronto."
   },
   {
-   "id": "pop-rock-simfonic-palau",
-   "titulo": "Pop-rock simfònic",
-   "tipo": "concierto",
-   "lugar": "Barcelona",
-   "zona": "Born / Gòtic",
-   "direccion": "Palau de la Música Catalana, C. Palau de la Música, 4-6",
-   "sesiones": [
-    "2027-01-23"
-   ],
-   "horario": "18:30",
-   "precio": "25–76 €",
-   "enlace": "https://www.palaumusica.cat/en/symphonic-pop-rock_1630697",
-   "motivo": "Queen, Pink Floyd, Beatles o ABBA con la Simfònica del Vallès y coro en el Palau: 80 minutos sin pausa un sábado por la tarde."
-  },
-  {
-   "id": "charlotte-perriand-miro",
-   "titulo": "Charlotte Perriand",
+   "id": "warhol-pop-icons-palau-martorell",
+   "titulo": "Andy Warhol. Pop Icons",
    "tipo": "museo",
    "lugar": "Barcelona",
-   "zona": "Montjuïc",
-   "direccion": "Fundació Joan Miró, Av. de Miramar, 1",
-   "fecha_inicio": "2026-10-06",
-   "fecha_fin": "2027-03-28",
-   "horario": "Martes a domingo, 10:00–19:00",
-   "precio": "18 €; menores de 12 años gratis",
-   "enlace": "https://www.barcelona.cat/museusbarcelona/ca/exposicio/exposicio-charlotte-perriand-99400772024",
-   "motivo": "Antológica de la diseñadora y arquitecta, con su diálogo con Sert, en el edificio del propio Sert: excusa perfecta para ir por fin a la Fundació Miró, que tienes pendiente."
+   "zona": "Born / Gòtic",
+   "direccion": "Palau Martorell, Carrer Ample, 11",
+   "fecha_inicio": "2026-11-13",
+   "fecha_fin": "2027-04-04",
+   "precio": "Desde 16 €",
+   "enlace": "https://www.catalannews.com/culture/item/barcelonas-palau-martorell-to-host-more-than-180-works-by-andy-warhol",
+   "motivo": "Más de 180 obras de Warhol, polaroids inéditas incluidas, a un paso de tus pendientes del Born: expo + vermut en una mañana."
   },
   {
    "id": "jujol-400-metros-mnac",
@@ -152,18 +149,17 @@
    "motivo": "Recién abierta: 400 metros de muebles, dibujos y documentos de Jujol, colaborador de Gaudí, ordenados por Perejaume; encaja con el modernismo que tienes pendiente (Sant Pau, La Pedrera)."
   },
   {
-   "id": "fira-de-reis-gran-via-2026",
-   "titulo": "Fira de Reis de la Gran Via",
+   "id": "llums-sant-pau-2026",
+   "titulo": "Els Llums de Sant Pau",
    "tipo": "plan",
    "lugar": "Barcelona",
-   "zona": "Eixample",
-   "direccion": "Gran Via, entre Muntaner y Calàbria",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2027-01-05",
-   "horario": "10:00–21:00 (sábados y vísperas de festivo hasta las 22:00; 5 de enero hasta las 3:00)",
-   "precio": "Gratis",
-   "enlace": "https://beteve.cat/agenda/fira-reis-gran-via-barcelona/",
-   "motivo": "Paseo con cochecito entre puestos de juguetes y artesanía para los primeros Reyes del bebé; mejor entre semana por la mañana."
+   "zona": "Guinardó",
+   "direccion": "Recinte Modernista de Sant Pau, Carrer de Sant Antoni Maria Claret, 167",
+   "fecha_inicio": "2026-11-19",
+   "fecha_fin": "2027-01-10",
+   "horario": "Por la tarde-noche",
+   "enlace": "https://www.escapadaambnens.com/es/festival/171/las-luces-de-sant-pau-2026-fechas-horarios-y-entradas-para-vivir-una-navidad-magica-en-barcelona/",
+   "motivo": "Recorrido de luces sobre El Petit Príncep en los jardines de Sant Pau, que tienes pendiente: plan navideño con el bebé hasta el 10 de enero (mejor a primera hora)."
   },
   {
    "id": "festival-infancia-2026",
