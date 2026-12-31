@@ -1,194 +1,180 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-31",
  "sugerencias": [
   {
-   "id": "bar-gros-eixample",
-   "titulo": "Bar Gros",
+   "id": "melos-eixample",
+   "titulo": "Melós",
    "tipo": "restaurante",
    "lugar": "Barcelona",
    "zona": "Eixample",
-   "direccion": "Carrer de Provença, 202",
-   "horario": "Todos los días, 12:30–23:30",
-   "precio": "35–40 € por persona",
-   "enlace": "https://www.directoalpaladar.com/viajes/este-bar-barcelona-reivindica-raciones-enormes-que-nadie-se-vaya-hambre-siempre-hemos-trabajado-asi-gente-flipa",
-   "motivo": "Bar de raciones enormes (croquetas, bombas de rabo de toro, huevos rotos) del equipo de Casa Angelita, abierto todos los días y sin reservas complicadas: plan fácil a pocos pasos de tus barras del Eixample."
+   "direccion": "Carrer de Mallorca, 303",
+   "precio": "Menú degustación",
+   "enlace": "https://es.ara.cat/comer/melos-nuevo-restaurante-barcelona-combina-territorio-confort-alegria_1_5566968.html",
+   "motivo": "El nuevo restaurante de Miquel Pardo, el cocinero de Cruix (que tienes pendiente): arroces de ortiguilla y cigala y cocina catalano-valenciana para una cena especial en tu Eixample."
   },
   {
-   "id": "osteria-condal",
-   "titulo": "Osteria Condal",
+   "id": "barra-oso-sant-gervasi",
+   "titulo": "Barra Oso",
    "tipo": "restaurante",
+   "lugar": "Barcelona",
+   "zona": "Sant Gervasi",
+   "direccion": "Carrer de Muntaner, 248",
+   "enlace": "https://www.timeout.es/barcelona/es/restaurantes/barra-oso",
+   "motivo": "Barra con cocina abierta de Óscar Álvarez, ex Fismuler (ya hecho) y Mesa Lobo (pendiente): bocadillo crujiente de callos, pollo «KFC» y un centenar de vinos, muchos por copa."
+  },
+  {
+   "id": "fjord-mungiu",
+   "titulo": "Fjord",
+   "tipo": "cine",
+   "lugar": "Barcelona",
+   "zona": "Varios cines",
+   "fecha_inicio": "2027-01-15",
+   "horario": "146 min",
+   "enlace": "https://www.lahiguera.net/cinemania/pelicula/12298",
+   "motivo": "Lo nuevo de Cristian Mungiu, con Sebastian Stan y Renate Reinsve, sobre una familia rumana que se muda a Noruega: el drama de autor fuerte del mes y candidato al Óscar."
+  },
+  {
+   "id": "yo-soy-rocky",
+   "titulo": "Yo soy Rocky",
+   "tipo": "cine",
+   "lugar": "Barcelona",
+   "zona": "Varios cines",
+   "fecha_inicio": "2027-01-22",
+   "horario": "128 min",
+   "enlace": "https://www.lahiguera.net/cinemania/pelicula/12481/",
+   "motivo": "Peter Farrelly cuenta cómo un joven Stallone se empeñó en escribir y protagonizar «Rocky»: plan de cine fácil y con buena acogida para una noche libre."
+  },
+  {
+   "id": "dones-pineiro-poliorama",
+   "titulo": "Les dones Piñeiro",
+   "tipo": "teatro",
+   "lugar": "Barcelona",
+   "zona": "Born / Gòtic",
+   "direccion": "La Rambla, 115 (Teatre Poliorama)",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": "2027-04-18",
+   "enlace": "https://www.teatrebarcelona.com/revista/els-10-espectacles-mes-esperats-del-2027-a-barcelona",
+   "motivo": "Comedia de Joan Yago que une a T de Teatre y La Calòrica: una familia gallega en la Barcelona obrera de los 80. Teatro catalán de calidad, en la línea de lo que ya tienes guardado."
+  },
+  {
+   "id": "la-pols-espai-texas",
+   "titulo": "La pols",
+   "tipo": "teatro",
+   "lugar": "Barcelona",
+   "zona": "Gràcia",
+   "direccion": "Espai Texas, Carrer de Bonavista, 3",
+   "fecha_inicio": "2027-01-28",
+   "fecha_fin": "2027-03-21",
+   "enlace": "https://www.teatrebarcelona.com/revista/els-10-espectacles-mes-esperats-del-2027-a-barcelona",
+   "motivo": "Sílvia Munt dirige el texto de Llàtzer Garcia sobre un hijo que recibe la noticia de la muerte de su padre; sala pequeña en Gràcia, ideal para cenar después por la zona."
+  },
+  {
+   "id": "drama-romantic-lliure",
+   "titulo": "Un drama romàntic",
+   "tipo": "teatro",
+   "lugar": "Barcelona",
+   "zona": "Montjuïc",
+   "direccion": "Teatre Lliure, Sala Fabià Puigserver (Passeig de Santa Madrona, 40-46)",
+   "fecha_inicio": "2027-02-11",
+   "fecha_fin": "2027-03-07",
+   "enlace": "https://www.teatrebarcelona.com/revista/els-10-espectacles-mes-esperats-del-2027-a-barcelona",
+   "motivo": "Comedia de Lucía Carballal con Victoria Luengo y Marina Salas sobre una pareja de clases distintas ante su boda, en pleno 50 aniversario del Lliure."
+  },
+  {
+   "id": "i-say-potato-villarroel",
+   "titulo": "I say potato",
+   "tipo": "teatro",
    "lugar": "Barcelona",
    "zona": "Eixample",
-   "direccion": "Avinguda del Paral·lel, 164",
-   "precio": "Carta; menús degustación de 70 € y 90 €",
-   "enlace": "https://www.theinfatuation.com/barcelona/reviews/osteria-condal",
-   "motivo": "La osteria de Paolo Casagrande (tres estrellas en Lasarte) con espaguetones de bogavante: una cena italiana especial, en la línea de Sartoria Panatieri, que ya marcaste como hecho."
+   "direccion": "La Villarroel, Carrer de Villarroel, 87",
+   "fecha_inicio": "2027-02-12",
+   "fecha_fin": "2027-03-14",
+   "enlace": "https://www.teatrebarcelona.com/revista/els-10-espectacles-mes-esperats-del-2027-a-barcelona",
+   "motivo": "Segunda parte de «You say tomato», con Anna Moliner y Joan Negrié como expareja que se reencuentra: comedia ligera a dos pasos de casa en el Eixample."
   },
   {
-   "id": "finca-nebot-poblenou",
-   "titulo": "Finca Nebot",
-   "tipo": "restaurante",
+   "id": "yuja-wang-palau-2027",
+   "titulo": "Yuja Wang (recital de piano)",
+   "tipo": "concierto",
    "lugar": "Barcelona",
-   "zona": "Poblenou",
-   "direccion": "Carrer de Pujades, 133",
-   "enlace": "https://es.ara.cat/comer/finca-nebot-huevos-mimosa-oreja-frita-fideos-cazuela-corazon-barrio-poblenou_1_5799114.html",
-   "motivo": "Cocina catalana de barrio (fideos a la cazuela, oreja frita, flan) de Leo Chechelnitzky, el de Mal Parit, que tienes pendiente: otra opción para tu ruta por Poblenou."
+   "zona": "Born / Gòtic",
+   "direccion": "Palau de la Música Catalana, C/ Palau de la Música, 4-6",
+   "sesiones": [
+    "2027-02-08"
+   ],
+   "horario": "20:00",
+   "precio": "45–85 €",
+   "enlace": "https://www.palaumusica.cat/en/yuja-wang_1624080",
+   "motivo": "Recital de una de las grandes pianistas del mundo, con programa sorpresa, en el Palau de la Música: noche especial para salir los dos."
   },
   {
-   "id": "cal-quiquet-poblenou",
-   "titulo": "Cal Quiquet",
-   "tipo": "restaurante",
-   "lugar": "Barcelona",
-   "zona": "Poblenou",
-   "direccion": "Carrer de Pujades, 93",
-   "precio": "Menú de mediodía 18 €",
-   "enlace": "https://www.theinfatuation.com/barcelona/reviews/cal-quiquet",
-   "motivo": "Casa de comidas catalana recién abierta con menú de mediodía a 18 €: un almuerzo sencillo entre semana, cerca de Catacroquet y Bajari."
-  },
-  {
-   "id": "minotauro-zvyagintsev",
-   "titulo": "Minotauro",
-   "tipo": "cine",
-   "lugar": "Barcelona",
-   "zona": "Varios cines",
-   "fecha_inicio": "2027-01-08",
-   "horario": "141 min",
-   "enlace": "https://www.filmaffinity.com/es/film979095.html",
-   "motivo": "Lo nuevo de Zviáguintsev (Leviatán), Gran Premio del Jurado en Cannes: thriller de un empresario en la Rusia de 2022, para una noche de cine de autor."
-  },
-  {
-   "id": "elsinor-simon-stone",
-   "titulo": "Elsinor",
-   "tipo": "cine",
-   "lugar": "Barcelona",
-   "zona": "Varios cines",
-   "fecha_inicio": "2027-01-20",
-   "enlace": "https://www.lahiguera.net/cinemania/pelicula/12600",
-   "motivo": "Andrew Scott como Ian Charleson, el actor de «Carros de fuego», preparando un Hamlet en 1989; dirige Simon Stone. Cine sobre teatro, para alguien con tanto teatro apuntado."
-  },
-  {
-   "id": "forat-blanc-beckett",
-   "titulo": "El forat blanc",
-   "tipo": "teatro",
-   "lugar": "Barcelona",
-   "zona": "Poblenou",
-   "direccion": "Sala Beckett, Carrer de Pere IV, 228",
-   "fecha_inicio": "2026-12-02",
-   "fecha_fin": "2027-01-17",
-   "horario": "En catalán",
-   "enlace": "https://es.ara.cat/cultura/teatro/sergi-belbel-vuelve-musical-madre-quiere-convertir-hijos-luz_1_5925790.html",
-   "motivo": "El primer musical de la Beckett, de Sergi Belbel y Òscar Roig: una madre reúne a sus cuatro hijos antes de morir. Concreta tu «Programación Sala Beckett» pendiente antes del 17 de enero."
-  },
-  {
-   "id": "retrat-dorian-gray-romea",
-   "titulo": "El retrat de Dorian Gray",
-   "tipo": "teatro",
-   "lugar": "Barcelona",
-   "zona": "Raval",
-   "direccion": "Teatre Romea, Carrer de l'Hospital, 51",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2027-01-17",
-   "horario": "90 min, en catalán",
-   "precio": "Desde 25 €",
-   "enlace": "https://www.atrapalo.com/entradas/el-retrat-de-dorian-gray-grec-2026_e4945258/",
-   "motivo": "Àngels Gonyalons sola en escena con cuarteto de cuerda en directo: uno de los éxitos del Grec 2026, que tenías en la lista, de vuelta en el Romea."
-  },
-  {
-   "id": "viva-suecia-palau-2027",
-   "titulo": "Viva Suecia",
+   "id": "kase-o-palau-sant-jordi",
+   "titulo": "Kase.O – Camisa de fuerza",
    "tipo": "concierto",
    "lugar": "Barcelona",
    "zona": "Montjuïc",
    "direccion": "Palau Sant Jordi, Passeig Olímpic, 5-7",
    "sesiones": [
-    "2027-01-16"
-   ],
-   "horario": "21:00",
-   "precio": "Desde 34 €",
-   "enlace": "https://www.laganzua.net/conciertos/viva-suecia-barcelona-1015958",
-   "motivo": "Los murcianos dan el salto al Palau Sant Jordi un sábado: un gran concierto de indie para una noche con canguro."
-  },
-  {
-   "id": "martin-kohlstedt-apolo",
-   "titulo": "Martin Kohlstedt",
-   "tipo": "concierto",
-   "lugar": "Barcelona",
-   "zona": "Poble Sec",
-   "direccion": "Sala Apolo, Nou de la Rambla, 113",
-   "sesiones": [
-    "2027-01-13"
+    "2027-01-29",
+    "2027-01-30"
    ],
    "horario": "20:30",
-   "precio": "Desde 33,50 €",
-   "enlace": "https://www.laganzua.net/conciertos/martin-kohlstedt-barcelona-1016594",
-   "motivo": "Piano y electrónica de este compositor alemán, que improvisa en directo: un concierto tranquilo y de entre semana que termina pronto."
+   "enlace": "https://palausantjordi.barcelona/en/kaseo-0",
+   "motivo": "La gira de Kase.O en el Palau Sant Jordi tras agotar la primera fecha; hay entradas con asiento numerado si preferís ir cómodos."
   },
   {
-   "id": "warhol-pop-icons-palau-martorell",
-   "titulo": "Andy Warhol. Pop Icons",
+   "id": "dana-lixenberg-kbr",
+   "titulo": "Dana Lixenberg. American Images",
    "tipo": "museo",
    "lugar": "Barcelona",
-   "zona": "Born / Gòtic",
-   "direccion": "Palau Martorell, Carrer Ample, 11",
-   "fecha_inicio": "2026-11-13",
-   "fecha_fin": "2027-04-04",
-   "precio": "Desde 16 €",
-   "enlace": "https://www.catalannews.com/culture/item/barcelonas-palau-martorell-to-host-more-than-180-works-by-andy-warhol",
-   "motivo": "Más de 180 obras de Warhol, polaroids inéditas incluidas, a un paso de tus pendientes del Born: expo + vermut en una mañana."
+   "zona": "Vila Olímpica",
+   "direccion": "KBr Fundación MAPFRE, Avinguda del Litoral, 30",
+   "fecha_inicio": "2026-10-01",
+   "fecha_fin": "2027-01-17",
+   "horario": "Martes a domingo, 11–20 h",
+   "enlace": "https://thisisbarcelona.com/es/agenda/exposicio-dana-lixenberg-american-images",
+   "motivo": "Últimas semanas de la retrospectiva de retratos de gran formato de Lixenberg en EE. UU.; paseo junto al mar con el carrito y visita de una hora."
   },
   {
-   "id": "jujol-400-metros-mnac",
-   "titulo": "Jujol 400 metros",
+   "id": "instrumental-baschet-museu-musica",
+   "titulo": "Instrumental Baschet. La utopia ressonant",
    "tipo": "museo",
    "lugar": "Barcelona",
-   "zona": "Montjuïc",
-   "direccion": "Museu Nacional d'Art de Catalunya, Palau Nacional",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2027-04-11",
-   "enlace": "https://www.museunacional.cat/es/jujol-400-metros",
-   "motivo": "Recién abierta: 400 metros de muebles, dibujos y documentos de Jujol, colaborador de Gaudí, ordenados por Perejaume; encaja con el modernismo que tienes pendiente (Sant Pau, La Pedrera)."
+   "zona": "Eixample",
+   "direccion": "Museu de la Música (L'Auditori), Carrer de Lepant, 150",
+   "fecha_inicio": "2026-04-17",
+   "fecha_fin": "2027-01-31",
+   "enlace": "https://ajuntament.barcelona.cat/museumusica/ca/exposicions/tipus/actuals",
+   "motivo": "Esculturas sonoras de los hermanos Baschet antes de que cierre el 31 de enero: visita tranquila y sonora, buena para ir con el bebé."
   },
   {
-   "id": "llums-sant-pau-2026",
-   "titulo": "Els Llums de Sant Pau",
+   "id": "casa-batllo-mapping-2027",
+   "titulo": "Casa Batlló Mapping 2027",
    "tipo": "plan",
    "lugar": "Barcelona",
-   "zona": "Guinardó",
-   "direccion": "Recinte Modernista de Sant Pau, Carrer de Sant Antoni Maria Claret, 167",
-   "fecha_inicio": "2026-11-19",
-   "fecha_fin": "2027-01-10",
-   "horario": "Por la tarde-noche",
-   "enlace": "https://www.escapadaambnens.com/es/festival/171/las-luces-de-sant-pau-2026-fechas-horarios-y-entradas-para-vivir-una-navidad-magica-en-barcelona/",
-   "motivo": "Recorrido de luces sobre El Petit Príncep en los jardines de Sant Pau, que tienes pendiente: plan navideño con el bebé hasta el 10 de enero (mejor a primera hora)."
-  },
-  {
-   "id": "festival-infancia-2026",
-   "titulo": "Festival de la Infància",
-   "tipo": "plan",
-   "lugar": "Barcelona",
-   "zona": "Montjuïc",
-   "direccion": "Fira Montjuïc, Palaus 1 y 2",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": "2026-12-31",
-   "horario": "10:00–15:00 y 16:00–21:00 (el 31, solo mañana)",
-   "precio": "11 €; pack familiar de 4, 38 €",
-   "enlace": "https://festivalinfancia.com/",
-   "motivo": "A cubierto en Fira Montjuïc y con Espai Mini para 0-4 años; este año, talleres dedicados a Gaudí. Los menores de 1 año no necesitan entrada."
-  },
-  {
-   "id": "cavalcada-reis-2027",
-   "titulo": "Cavalcada de Reis",
-   "tipo": "plan",
-   "lugar": "Barcelona",
-   "zona": "Varios barrios",
-   "direccion": "De Marquès de l'Argentera a Montjuïc, por Paral·lel, Sant Antoni y Sepúlveda",
+   "zona": "Eixample",
+   "direccion": "Passeig de Gràcia, 43",
    "sesiones": [
-    "2027-01-05"
+    "2027-01-30",
+    "2027-01-31"
    ],
-   "horario": "Llegada por mar 16:30; cabalgata 18:00–21:10 aprox.",
+   "horario": "19:45–22:30, pases cada 30 min",
    "precio": "Gratis",
-   "enlace": "https://beteve.cat/agenda/cavalcada-reis-barcelona-recorregut/",
-   "motivo": "La primera cabalgata del bebé: la llegada en barco al Portal de la Pau (16:30) es la opción más temprana, y por Sant Antoni pasa hacia las 19:45."
+   "enlace": "https://www.barcelona.cat/biennalartsdigitals/es/mas-biennal/casa-batllo-mapping-2027",
+   "motivo": "Proyección gratuita sobre la fachada de Gaudí, de Joanie Lemercier con Maria Arnal en directo: plan corto al aire libre que se puede hacer con el carrito."
+  },
+  {
+   "id": "tres-tombs-sant-antoni-2027",
+   "titulo": "Festa Major de Sant Antoni i Tres Tombs",
+   "tipo": "plan",
+   "lugar": "Barcelona",
+   "zona": "Sant Antoni",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-24",
+   "horario": "Cabalgata de los Tres Tombs: sábado 23 por la mañana (pendiente de programa oficial)",
+   "precio": "Gratis",
+   "enlace": "https://barcelona.cat/culturapopular/en/festivals-and-traditions/tres-tombs-de-barcelona",
+   "motivo": "Desfile de caballos y carruajes y fiesta mayor de barrio: plan matinal en familia, ideal para la primera salida de fiesta con el bebé."
   }
  ]
 }
